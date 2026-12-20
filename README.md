@@ -29,6 +29,7 @@ We built **TrustEscrow**, an AI agent team that runs overnight, writes a report 
 - `MORNING_REPORT.md` — overnight summary for human review
 
 ## Honest Scope & Limits
+- **Pluggable verification gate:** For this hackathon, **SonarQube Cloud** is our primary third-party gate. The Verifier is designed as a pluggable slot, so in the future it can swap in local/offline checkers (like ESLint, Semgrep, or unit tests) without changing the Trust Escrow workflow.
 - **Crash recovery is idempotent, not zero-waste:** On restart, the runner checks what is already completed/receipted before continuing, but an in-flight step may be called again.
 - **Instant new-hotspot blocking is planned:** Automatic rescan-based blocking for newly introduced hotspots requires confirmed push/rescan wiring.
 - **External scheduling:** Batch timing (every 15–30 minutes) is triggered outside Omega via a Windows loop or Task Scheduler.
