@@ -1,5 +1,6 @@
 {
-  "run_id": "20261221T173540Z",
+  "run_id": "20261221T173829Z",
+  "updated_at": "2026-12-21T17:38:34.047249+00:00",
   "results": [
     {
       "issue": {
@@ -23,6 +24,52 @@
         "backup_path": null
       },
       "receipt": "runs\\20261221T173540Z_issue_1.json"
+    },
+    {
+      "issue": {
+        "rule": "python:S8786",
+        "file": "hafsa-54_Night-shift-trust-escrow:src/fixer.py",
+        "line": 71,
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "source": "sonarqube"
+      },
+      "status": "Blocked / Needs Human",
+      "attempts": 2,
+      "reason": "Issue python:S8786 still present on re-scan.",
+      "patch": {
+        "model": "gpt-4o-mini",
+        "attempt": 2,
+        "file": "hafsa-54_Night-shift-trust-escrow:src/fixer.py",
+        "line": 71,
+        "rule": "python:S8786",
+        "summary": "[local-patch] Skipped python:S8786 at line 71: file not found",
+        "applied": false,
+        "backup_path": null
+      },
+      "receipt": "runs\\20261221T173829Z_issue_1.json"
+    },
+    {
+      "issue": {
+        "rule": "python:S8786",
+        "file": "hafsa-54_Night-shift-trust-escrow:src/gate.py",
+        "line": 91,
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "source": "sonarqube"
+      },
+      "status": "Blocked / Needs Human",
+      "attempts": 2,
+      "reason": "Issue python:S8786 still present on re-scan.",
+      "patch": {
+        "model": "gpt-4o-mini",
+        "attempt": 2,
+        "file": "hafsa-54_Night-shift-trust-escrow:src/gate.py",
+        "line": 91,
+        "rule": "python:S8786",
+        "summary": "[local-patch] Skipped python:S8786 at line 91: file not found",
+        "applied": false,
+        "backup_path": null
+      },
+      "receipt": "runs\\20261221T173829Z_issue_2.json"
     }
   ]
 }
