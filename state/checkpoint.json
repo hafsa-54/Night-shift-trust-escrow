@@ -1,0 +1,28 @@
+{
+  "run_id": "20261221T173540Z",
+  "results": [
+    {
+      "issue": {
+        "rule": "invalid-syntax",
+        "file": "C:\\Users\\Admin\\Night-shift-trust-escrow\\samples\\broken_code.py",
+        "line": 75,
+        "message": "Simple statements must be separated by newlines or semicolons",
+        "source": "ruff"
+      },
+      "status": "Blocked / Needs Human",
+      "attempts": 2,
+      "reason": "Issue invalid-syntax still present on re-scan.",
+      "patch": {
+        "model": "gpt-4o-mini",
+        "attempt": 2,
+        "file": "C:\\Users\\Admin\\Night-shift-trust-escrow\\samples\\broken_code.py",
+        "line": 75,
+        "rule": "invalid-syntax",
+        "summary": "[local-patch] No safe rule for invalid-syntax at line 75: Simple statements must be separated by newlines or semicolons",
+        "applied": false,
+        "backup_path": null
+      },
+      "receipt": "runs\\20261221T173540Z_issue_1.json"
+    }
+  ]
+}
